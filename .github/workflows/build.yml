@@ -13,6 +13,8 @@ on:
     paths:
       - Dockerfile
       - entrypoint.sh
+      # Dependabot updates the actions: build once with them before the merge.
+      - '.github/workflows/**'
 
 jobs:
   docker:
